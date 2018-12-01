@@ -10,6 +10,15 @@ centos的系统 使用 [vinga](https://github.com/kszym2002/ssrpanel-be/wiki/Cen
 
 `chmod +x /usr/local/bin/docker-compose`
 
+centos 安装docker-compose 执行
+
+`yum -y install epel-release`
+
+`yum -y install python-pip`
+
+`pip install docker-compose`
+
+
 下载 [caddy.zip](https://github.com/taishanv/ssrpanel-be/releases/download/nginx/caddy.zip) 并且解压
 
 `wget https://github.com/taishanv/ssrpanel-be/releases/download/caddy/caddy.zip`
