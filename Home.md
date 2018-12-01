@@ -65,7 +65,7 @@ v2ray
 传入端口修改后 请记得之后出现这个端口都要相应更改
 WS路径更改的 请相应更新 ……/caddy/caddyfile 配置下proxy /panda v2ray:990
 
-`vi /varay/config.properties`
+`vi /v2ray/config.properties`
 
 v2ray.grpc.port=7781 与修改后的传入端口一致
 v2ray.alter-id=16 与前端一致
