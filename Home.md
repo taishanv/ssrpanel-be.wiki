@@ -5,14 +5,19 @@ ubuntu、debian的系统 执行 `curl -fsSL get.docker.com | sh`
 centos的系统 使用 [vinga](https://github.com/kszym2002/ssrpanel-be/wiki/Centos%E5%AE%89%E8%A3%85docker-ce%E6%95%99%E7%A8%8B) 大佬的方法进行安装
 
 安装docker-compose 执行
+
 `curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
 `chmod +x /usr/local/bin/docker-compose`
 
 下载 [caddy.zip](https://github.com/taishanv/ssrpanel-be/releases/download/nginx/caddy.zip) 并且解压
+
 `wget https://github.com/taishanv/ssrpanel-be/releases/download/caddy/caddy.zip`
+
 `unzip caddy.zip -d caddy`
 
 docker-compose 使用说明
+
 进入实例目录
 `cd /root/caddy`
 
@@ -70,26 +75,30 @@ caddy
 `vi /caddy/caddyfile`
 
 只需修改网址和邮箱即可
-`http://xx.xx {
-redir https://xx.xx{url}
-}
-xx.xx
-{
-  root /srv/www
-  tls x@gmail.com
-  proxy /panda v2ray:990 {
-    websocket
-    header_upstream -Origin
-  }
-}`
 
+`http://xx.xx {`
+`redir https://xx.xx{url}`
+`}`
+`xx.xx`
+`{`
+  `root /srv/www`
+  `tls x@gmail.com`
+  `proxy /panda v2ray:990 {`
+    `websocket`
+    `header_upstream -Origin`
+  `}`
+`}`
 
 ssrmu
 
 `vi /ssrmu/user-config.json`
+
 "redirect": ["127.0.0.1:443"] 默认反代443端口 访问ssr端口自动跳转2048小游戏
+
 需要单端口多用户 自行修改配置
+
 `vi /ssrmu/usermysql.json`
+
 修改成自己的数据库
 dns.conf
 可以自定义成自己喜欢的DNS
